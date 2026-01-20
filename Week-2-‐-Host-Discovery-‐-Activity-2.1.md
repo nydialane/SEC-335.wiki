@@ -1,5 +1,7 @@
 ## Bash script to ping ips in a range anmd output a list of "up addresses" and into a file called sweep.txt
 
+call by doing: `bash IPList.bash 10.0.5`
+
 ```bash
 
 #!/bin/bash
@@ -26,3 +28,8 @@
  	grep -o -E "[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}" >> sweep.txt
  done
 ```
+## A one liner using fping to ping ip's in a range and output a list of "up ip addresses" into the file called sweep2.txt
+
+`fping -g -q -a -s 10.0.5.2 10.0.5.50 >> sweep2.txt`
+
+
