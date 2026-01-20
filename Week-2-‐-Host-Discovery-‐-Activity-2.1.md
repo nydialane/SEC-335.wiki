@@ -1,6 +1,7 @@
 ## Bash script to ping ips in a range anmd output a list of "up addresses" and into a file called sweep.txt
 
-```
+```bash
+
 #!/bin/bash
 
 # Lists all the IPs in the given network prefix
