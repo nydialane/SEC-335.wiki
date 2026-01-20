@@ -1,6 +1,6 @@
 ### 1
 
-**Bash script to ping ips in a range anmd output a list of "up addresses" and into a file called sweep.txt**
+> **Bash script to ping ips in a range anmd output a list of "up addresses" and into a file called sweep.txt**
 
 call by doing: `bash IPList.bash 10.0.5`
 
