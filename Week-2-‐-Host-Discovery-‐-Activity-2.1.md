@@ -38,19 +38,46 @@ call by doing: `bash IPList.bash 10.0.5`
 
 -g
 
-> Generate a target list from a supplied IP netmask, or a starting and ending IP. Specify the netmask or start/end in the targets portion of the command line. If a network with netmask is given, the network and broadcast addresses will be excluded. 
+* Generate a target list from a supplied IP netmask, or a starting and ending IP. Specify the netmask or start/end in the targets portion of the command line. If a network with netmask is given, the network and broadcast addresses will be excluded. 
 
 -q 
 
-> Quiet. Don’t show per-probe results, but only the final summary. Also don’t show ICMP error messages.
+* Quiet. Don’t show per-probe results, but only the final summary. Also don’t show ICMP error messages.
 
 -a
 
-> Show systems that are alive.
+* Show systems that are alive.
 
 -s 
 
-> Print cumulative statistics upon exit.
+* Print cumulative statistics upon exit.
 
+## 3
+
+> A one liner that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep3.txt
+
+`nmap 10.0.5.0/24 -oG - | awk '/Up$/{print $2}' >> sweep3.txt`
+
+-oG
+
+*Grepable output to the file grep.file
+
+awk
+
+* Used for pattern scanning and processing language. It's useful for handling text files and used for data extraction and reporting.
+
+'/Up$/{print $2}'
+
+* finds when up is present and sends the second value, IP address, to file
+
+## Reflection
+
+It has become very clear that my bash skills are rusty and applying my skills more often will get these back up. It helps to look back at my SYS-320 scripts to remember various methods.
+
+Helpful resources:
+
+[nmap cheat sheet](https://www.stationx.net/nmap-cheat-sheet/)
+
+[fping cheat sheet](https://fping.org/fping.8.html)
 
 
