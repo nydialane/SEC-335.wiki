@@ -1,4 +1,4 @@
-### 1
+## 1
 
 > **Bash script to ping ips in a range anmd output a list of "up addresses" and into a file called sweep.txt**
 
