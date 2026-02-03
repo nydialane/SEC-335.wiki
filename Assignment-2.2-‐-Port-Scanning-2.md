@@ -9,7 +9,7 @@
 
 ## switches
 
--sV 
+-sV
 
 `Attempts to determine the version of the service running on port`
 
