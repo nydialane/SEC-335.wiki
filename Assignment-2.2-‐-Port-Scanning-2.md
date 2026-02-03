@@ -5,7 +5,7 @@
 
 ## basic syntax -
 
-* nmap ** IP ADDRESS
+* nmap **IP ADDRESS**
 
 ## switches
 
