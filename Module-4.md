@@ -39,6 +39,10 @@ sudo pip install nmaptocsv -break-system-packages
 
 `nmaptocsv -i top100.txt -d "," `
 
+* paste into form 
+
+<img width="771" height="134" alt="image" src="https://github.com/user-attachments/assets/19cac8cf-f564-40d9-b26a-1b230779411d" />
+
 
 ## Part 3
 
