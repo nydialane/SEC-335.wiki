@@ -27,6 +27,17 @@ sudo apt update
 sudo apt install python3-pip
 sudo pip install nmaptocsv -break-system-packages
 ```
+* Organizing results of scan (make sure in correct directory to store)
+
+`nmap -sT -sV -top-ports 100 -Pn 10.0.5.23 -oG top100.txt`
+
+* check output
+
+`cat top100.txt`
+
+* convert to processible text
+
+`nmaptocsv -i top100.txt -d "," `
 
 
 ## Part 3
