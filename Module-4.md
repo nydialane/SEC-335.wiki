@@ -55,7 +55,7 @@ Apache httpd 2.2.15 (CentOS)
 * Denial of service
 * Timeout issues
 * Authentication Bypass
-* [source](https://httpd.apache.org/security/vulnerabilities_22.html#:~:text=moderate:%20mod_dav%20crash%20(CVE%2D,Affects) 
+* [source](https://httpd.apache.org/security/vulnerabilities_22.html#:~:text=moderate:%20mod_dav%20crash%20(CVE%2D,Affects)  )
 
 ## Part 4
 
