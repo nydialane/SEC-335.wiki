@@ -21,6 +21,13 @@ Apache 2.4.52
 
 ## Part 2
 
+Install nmaptocsv using the following commands
+```
+sudo apt update
+sudo apt install python3-pip
+sudo pip install nmaptocsv -break-system-packages
+```
+
 
 ## Part 3
 
