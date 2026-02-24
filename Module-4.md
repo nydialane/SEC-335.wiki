@@ -46,6 +46,17 @@ sudo pip install nmaptocsv -break-system-packages
 
 ## Part 3
 
+OpenSSH 5.3 (protocol 2.0)
+Remote code execution
+Hijacking 
+[source](https://blog.qualys.com/vulnerabilities-threat-research/2024/07/01/regresshion-remote-unauthenticated-code-execution-vulnerability-in-openssh-server) 
+
+Apache httpd 2.2.15 (CentOS)
+Denila of service
+Timeout issues
+Authentication Bypass
+[source](https://httpd.apache.org/security/vulnerabilities_22.html#:~:text=moderate:%20mod_dav%20crash%20(CVE%2D,Affects) 
+
 
 ## Part 4
 
