@@ -1,1 +1,31 @@
-## Activity 4.1 - Exploiting Cupcake 
+# Activity 4.1 - Exploiting Cupcake 
+
+## Part 1 - Active Recon
+
+* What can you find out about the target?
+
+* Make sure to check the top 100 TCP ports to see what ports are listening
+
+Port 80 is listening!
+
+<img width="537" height="166" alt="image" src="https://github.com/user-attachments/assets/4423d3b0-6040-40f6-9e5b-5a8388446c55" />
+
+* For those ports that are open, run another scan that attempts to run version detection against the service port.
+
+<img width="1254" height="474" alt="image" src="https://github.com/user-attachments/assets/87fe9882-99b0-4c55-9d18-39696e8a006d" />
+
+Apache 2.4.52
+
+<img width="760" height="186" alt="image" src="https://github.com/user-attachments/assets/5cd20973-7b0b-48ea-a1f0-ad16883ad1f7" />
+
+
+## Part 2
+
+
+## Part 3
+
+
+## Part 4
+
+
+## Part 5
