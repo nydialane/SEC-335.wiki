@@ -85,5 +85,18 @@ Apache httpd 2.2.15 (CentOS)
 
 <img width="938" height="588" alt="image" src="https://github.com/user-attachments/assets/61653c7e-bb7e-4c83-91bd-1ffca98f41ff" />
 
+* The code behind the status cgi
+
+`curl http://10.0.5.23/cgi-bin/status`
+
+<img width="616" height="138" alt="image" src="https://github.com/user-attachments/assets/8383450c-ec76-459a-aba2-6ce939fb9313" />
+
+
+* The results of running ifconfig
+
+`curl ifconfig.me/ip 10.0.5.23`
+
+<img width="554" height="56" alt="image" src="https://github.com/user-attachments/assets/1be12c36-344c-41e5-9a6c-33f8bcf935b5" />
 
 ## Part 5
+
