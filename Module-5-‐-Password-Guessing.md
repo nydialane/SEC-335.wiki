@@ -1,0 +1,52 @@
+# Lab 5.1
+
+***
+
+## nslookup 
+
+`nslookup 10.0.5.21 10.0.5.22`
+
+<img width="386" height="66" alt="image" src="https://github.com/user-attachments/assets/a621995e-007e-40ff-b164-56935d7c2b12" />
+
+* the website - yay personal info!
+
+<img width="1309" height="902" alt="image" src="https://github.com/user-attachments/assets/a3ee53f2-8642-44d6-b00d-7edf6d83ec0c" />
+
+* being hosted on port 80 oooooo wow
+
+<img width="1237" height="508" alt="image" src="https://github.com/user-attachments/assets/0f0fe9fc-b10e-4392-add8-72e49d66e568"/>
+
+## Hacking the Shire Staff
+
+### Cewl
+
+* create four separate word lists for the four users 
+
+`cewl http://10.0.5.21/bios/frodo -w frodo.txt -d 2`
+`cewl http://10.0.5.21/bios/pippin -w pippin.txt -d 2`
+`cewl http://10.0.5.21/bios/bilbo -w bilbo.txt -d 2`
+`cewl http://10.0.5.21/bios/samwise -w samwise.txt -d 2`
+
+* digest it down to just proper nouns
+
+`cat frodo.txt | grep -oP '\w*[A-Z]+\w*' > frodoClose.txt `
+`cat pippin.txt | grep -oP '\w*[A-Z]+\w*' > pippinClose.txt `
+`cat bilbo.txt | grep -oP '\w*[A-Z]+\w*' > bilboClose.txt `
+`cat samwise.txt | grep -oP '\w*[A-Z]+\w*' > samwiseClose.txt `
+
+* manually get rid of useless words like 'The' and others I felt wouldn't get me closer to breaking the password
+
+* move files into organized folders for each 
+
+### Rsmangler
+
+* its worth it to note that flags in rsmangler specifically turn OFF options
+
+rsmangler -f frodoTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output frodoMangled1.txt
+rsmangler -f pippinTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output pippinMangled1.txt
+rsmangler -f bilboTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output bilboMangled1.txt
+rsmangler -f samwiseTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output samewiseMangled1.txt
+
+break down of the command:
+* `-m 9` minimum word length of 9
+* maximum word length of 12
