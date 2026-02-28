@@ -23,15 +23,21 @@
 * create four separate word lists for the four users 
 
 `cewl http://10.0.5.21/bios/frodo -w frodo.txt -d 2`
+
 `cewl http://10.0.5.21/bios/pippin -w pippin.txt -d 2`
+
 `cewl http://10.0.5.21/bios/bilbo -w bilbo.txt -d 2`
+
 `cewl http://10.0.5.21/bios/samwise -w samwise.txt -d 2`
 
 * digest it down to just proper nouns
 
 `cat frodo.txt | grep -oP '\w*[A-Z]+\w*' > frodoClose.txt `
+
 `cat pippin.txt | grep -oP '\w*[A-Z]+\w*' > pippinClose.txt `
+
 `cat bilbo.txt | grep -oP '\w*[A-Z]+\w*' > bilboClose.txt `
+
 `cat samwise.txt | grep -oP '\w*[A-Z]+\w*' > samwiseClose.txt `
 
 * manually get rid of useless words like 'The' and others I felt wouldn't get me closer to breaking the password
@@ -44,8 +50,11 @@
 * it gets really mad at blank spaces in files so make sure there are none in your trimmed txt
 
 `rsmangler -f frodoTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output frodoMangled1.txt`
+
 `rsmangler -f pippinTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output pippinMangled1.txt`
+
 `rsmangler -f bilboTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output bilboMangled1.txt`
+
 `rsmangler -f samwiseTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output samewiseMangled1.txt`
 
 * break down of the command - [source](https://www.kali.org/tools/rsmangler/):
