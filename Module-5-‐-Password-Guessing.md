@@ -114,7 +114,7 @@ frodo's password did not work!
 
 `hydra -l samwise.gamgee -P samewiseMangled1.txt 10.0.5.21 -t 4 ssh`
 
-
+<img width="682" height="256" alt="image" src="https://github.com/user-attachments/assets/138413b4-f014-49ac-a61b-08bd55a3696b" />
 
 bilbo did not work!
 
