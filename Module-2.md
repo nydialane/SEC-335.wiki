@@ -1,10 +1,14 @@
-# Nmap Cheat Sheet:
+# Assignment 2.2 ‐ Port Scanning 2
+
+***
+
+## Nmap Cheat Sheet:
 
 [Source 1](https://www.stationx.net/nmap-cheat-sheet)
 
 [Source 2](https://nmap.org/book/port-scanning-options.html)
 
-## basic syntax -
+### basic syntax -
 
 * nmap < **IP ADDRESS** >
 
@@ -32,3 +36,4 @@
 # Reflection:
 
 This lab was relatively smooth, nmap flags/switches are pretty clear in what they do and there's a lot of documentation to find the one or combination of flags that meet the needs.  
+
