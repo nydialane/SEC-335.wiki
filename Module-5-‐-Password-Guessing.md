@@ -78,6 +78,7 @@ break down of the command - [source](https://www.kali.org/tools/rsmangler/):
 
 * secret directory... will we get in?
 
+<img width="1192" height="467" alt="image" src="https://github.com/user-attachments/assets/8e78d350-5033-40db-a846-b3c651294fed"/>
 
 ### password guessing
 
