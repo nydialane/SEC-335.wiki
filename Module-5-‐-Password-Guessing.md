@@ -57,7 +57,7 @@
 
 `rsmangler -f samwiseTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output samewiseMangled1.txt`
 
-* break down of the command - [source](https://www.kali.org/tools/rsmangler/):
+break down of the command - [source](https://www.kali.org/tools/rsmangler/):
 
 * `-m 9` minimum word length of 9
 * `-x 12`maximum word length of 12
@@ -66,6 +66,18 @@
 * `-e` add ed to the end of the word
 * `-i` add ing to the end of the word
 * `-a` create an acronym based on all the words entered in order and add to word list
+
+## dirb
+
+* using dirb against the site to find secret hidden directories (-r turns off recursion)
+
+`dirb http://10.0.5.21 -r `
+
+
+<img width="462" height="495" alt="image" src="https://github.com/user-attachments/assets/c033dc27-be7d-4563-b1a9-e68c15ae963d" />
+
+* secret directory... will we get in?
+
 
 ### password guessing
 
