@@ -177,5 +177,5 @@ wow that was easy and we can ssh in!
 
 ## Reflection:
 
-This lab did through some headaches my way. It didn't help there was another script that was one digit away, 40389 that I kept trying to grab instead. I should have noticed it was a php file. 
+This lab did through some headaches my way. It didn't help there was another script that was one digit away, 40389 that I kept trying to grab instead. I should have noticed it was a php file. The syntax of the initial curl commends also drove me a bit crazy but at the end it was satisfying to break through. 
 
