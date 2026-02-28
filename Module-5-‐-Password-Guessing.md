@@ -41,13 +41,14 @@
 ### Rsmangler
 
 * its worth it to note that flags in rsmangler specifically turn OFF options
+* it gets really mad at blank spaces in files so make sure there are none in your trimmed txt
 
-rsmangler -f frodoTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output frodoMangled1.txt
-rsmangler -f pippinTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output pippinMangled1.txt
-rsmangler -f bilboTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output bilboMangled1.txt
-rsmangler -f samwiseTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output samewiseMangled1.txt
+`rsmangler -f frodoTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output frodoMangled1.txt`
+`rsmangler -f pippinTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output pippinMangled1.txt`
+`rsmangler -f bilboTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output bilboMangled1.txt`
+`rsmangler -f samwiseTrimmed.txt -m 9 -x 12 -r -s -e -i -a --output samewiseMangled1.txt`
 
-break down of the command - [source](https://www.kali.org/tools/rsmangler/):
+* break down of the command - [source](https://www.kali.org/tools/rsmangler/):
 
 * `-m 9` minimum word length of 9
 * `-x 12`maximum word length of 12
@@ -56,3 +57,7 @@ break down of the command - [source](https://www.kali.org/tools/rsmangler/):
 * `-e` add ed to the end of the word
 * `-i` add ing to the end of the word
 * `-a` create an acronym based on all the words entered in order and add to word list
+
+### password guessing
+
+
