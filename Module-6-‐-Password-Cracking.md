@@ -47,6 +47,17 @@ orange - `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwb
 <img width="941" height="38" alt="image" src="https://github.com/user-attachments/assets/1dec7032-85b6-434f-941d-74dc17692000" />
 
 
-## unshadow
+## unshadow tool 
 
+shadow + passwd -> john the ripper (JTR)
+
+unshadow etc_passwd.txt etc_shadow.txt > unshadow.txt
+
+<img width="941" height="203" alt="image" src="https://github.com/user-attachments/assets/440baf26-6906-4a61-ae88-dd9625fa3e6c" />
+
+## john the ripper (JTR)
+
+* takes a really long time 
+
+john --wordlist="usr/share/wordlists/rockyou.txt" unshadow.txt
 
