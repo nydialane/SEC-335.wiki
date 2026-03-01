@@ -33,7 +33,18 @@ Lets us know we are using SHA-512
 
 * 6 = SHA-512
 
-after green - `rounds=1000` is the salt blue `poPWvLT/CfA/sxS/` followed by the salt hash orange - `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ`
+green - `rounds=1000` 
+
+* more info to figure out the algorithm used 
+
+
+blue `poPWvLT/CfA/sxS/` 
+
+* is the salt
+
+orange - `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ`
+
+* the salt hash
 
 <img width="941" height="38" alt="image" src="https://github.com/user-attachments/assets/1dec7032-85b6-434f-941d-74dc17692000" />
 
