@@ -61,4 +61,6 @@ unshadow etc_passwd.txt etc_shadow.txt > unshadow.txt
 
 `john --wordlist="/home/champuser/SEC-335/week4/rockyou.txt" unshadow.txt`
 
+<img width="817" height="397" alt="image" src="https://github.com/user-attachments/assets/53f369f9-02aa-4790-81a2-f7d761670dd5" />
+
 
