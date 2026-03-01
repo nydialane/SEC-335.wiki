@@ -23,5 +23,9 @@
 
 <img width="391" height="146" alt="image" src="https://github.com/user-attachments/assets/31d85f9c-2bd7-4f5f-a6f8-e0cc1e2e6a61" />
 
+Things we see 
 
+`:$6$`
+
+`rounds = 1000`
 
