@@ -23,9 +23,19 @@
 
 <img width="391" height="146" alt="image" src="https://github.com/user-attachments/assets/31d85f9c-2bd7-4f5f-a6f8-e0cc1e2e6a61" />
 
-Things we see 
+Yellow - `:$6$`
 
-`:$6$`
+Lets us know we are using SHA-512
 
-`rounds = 1000`
+* 1 = MD5 
+
+* 5 = SHA-256 
+
+* 6 = SHA-512
+
+after green - `rounds=1000` is the salt blue `poPWvLT/CfA/sxS/` followed by the salt hash orange - `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ`
+
+<img width="941" height="38" alt="image" src="https://github.com/user-attachments/assets/1dec7032-85b6-434f-941d-74dc17692000" />
+
+
 
