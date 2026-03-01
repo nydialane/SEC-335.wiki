@@ -19,9 +19,7 @@
 
 * I just did this by copy and pasting the outputs into a new file
 
-<img width="441" height="87" alt="image" src="https://github.com/user-attachments/assets/4b394052-7121-4b72-b536-3453039e0a28" />
-
-<img width="391" height="146" alt="image" src="https://github.com/user-attachments/assets/31d85f9c-2bd7-4f5f-a6f8-e0cc1e2e6a61" />
+## etc_shadow 
 
 Yellow - `:$6$`
 
@@ -48,5 +46,7 @@ orange - `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwb
 
 <img width="941" height="38" alt="image" src="https://github.com/user-attachments/assets/1dec7032-85b6-434f-941d-74dc17692000" />
 
+
+## unshadow
 
 
