@@ -59,5 +59,5 @@ unshadow etc_passwd.txt etc_shadow.txt > unshadow.txt
 
 * takes a really long time 
 
-john --wordlist="usr/share/wordlists/rockyou.txt" unshadow.txt
+john --wordlist="/usr/share/wordlists/rockyou.txt.gz" unshadow.txt
 
