@@ -88,4 +88,4 @@ python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('gala
 
 ## hashcat
 
-`hashcat -m 1800 -a 0 -o cracked.txt unshadow.txt /usr/share/wordlists/rockyou.txt`
+`hashcat -m 1800 -a 0 -o cracked.txt unshadow.txt /home/champuser/SEC-335/week4/rockyou.txt`
