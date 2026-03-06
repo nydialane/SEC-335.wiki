@@ -85,3 +85,7 @@ python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('gala
 ```
 
 <img width="1103" height="61" alt="image" src="https://github.com/user-attachments/assets/a2a71c78-8909-4680-bd9c-8397b1a1e40d" />
+
+## hashcat
+
+`hashcat -m 1800 -a 0 -o cracked.txt unshadow.txt /usr/share/wordlists/rockyou.txt`
