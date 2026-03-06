@@ -63,4 +63,25 @@ unshadow etc_passwd.txt etc_shadow.txt > unshadow.txt
 
 <img width="817" height="397" alt="image" src="https://github.com/user-attachments/assets/53f369f9-02aa-4790-81a2-f7d761670dd5" />
 
+* reverse engineer the shadow file using python
 
+* syntax
+
+```
+python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('(password),rounds=(rounds),salt='(salt)'))"
+```
+
+* for boromir
+
+```
+python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('BoRomir2000Z',rounds=1000,salt='UvKLGar/VWtqFGCE'))"
+```
+
+* for galadriel
+
+
+```
+python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('galadrielarwen111',rounds=1000,salt='poPWvLT/CfA/sxS/'))"
+```
+
+<img width="1103" height="61" alt="image" src="https://github.com/user-attachments/assets/a2a71c78-8909-4680-bd9c-8397b1a1e40d" />
