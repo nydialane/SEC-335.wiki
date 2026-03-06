@@ -89,3 +89,11 @@ python3 -c "from passlib.hash import sha512_crypt; print(sha512_crypt.hash('gala
 ## hashcat
 
 `hashcat -m 1800 -a 0 -o cracked.txt unshadow.txt /home/champuser/SEC-335/week4/rockyou.txt`
+
+<img width="960" height="138" alt="image" src="https://github.com/user-attachments/assets/bfeb8126-10f4-4053-9673-a2e6694f1375" />
+
+
+## loot doc
+
+<img width="422" height="233" alt="image" src="https://github.com/user-attachments/assets/1ee2d810-914f-424c-ae4d-27f2f1ad04c9" />
+
