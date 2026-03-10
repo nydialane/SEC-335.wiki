@@ -155,3 +155,7 @@ mysql -u root -p1Tookie --database=mysql -e "SHOW TABLES"
 
 `hashcat -m 12100 hashPippin.txt -a 0 rockyouP.txt`
 
+* ouch...brb
+
+<img width="497" height="34" alt="image" src="https://github.com/user-attachments/assets/92915330-73a8-47db-a589-df91a0c9aef1" />
+
