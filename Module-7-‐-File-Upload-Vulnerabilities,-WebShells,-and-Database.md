@@ -60,7 +60,7 @@ put webshell.php /upload/nydia_webshell.php
 
 <img width="586" height="116" alt="image" src="https://github.com/user-attachments/assets/11cd50d3-55eb-430e-81dd-d3eca91ae8b5" />
 
-* navigate to the file on the browser (10.0.5.25/upload/nydia_webshell.php
+* navigate to the file on the browser (10.0.5.25/upload/nydia_webshell.php)
 
 * run an `cat /etc/passwd` command
 
