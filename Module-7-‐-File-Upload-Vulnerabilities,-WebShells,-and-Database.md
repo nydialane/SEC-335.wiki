@@ -43,7 +43,7 @@ lcd /home/champuser/Downloads
 
 * upload our pic
 
-`put nydia_pic.webp /upload/nydia_pic.webp
+`put nydia_pic.webp /upload/nydia_pic.webp`
 
 * tadah
 
