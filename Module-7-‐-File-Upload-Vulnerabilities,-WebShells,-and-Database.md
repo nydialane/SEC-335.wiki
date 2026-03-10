@@ -87,29 +87,6 @@ put webshell.php /upload/nydia_webshell.php
 
 ### Elevation
 
-
-
-
-
-
-
-
-
-
-# Assignment 7.1 WebShells
-
-### Preparation
-
-* create a directory called webshells
-
-* copy /usr/share/webshells/php/simple-backdoor.php to the directory
-
-`/usr/share/webshells/php/simple-backdoor.php simple-backdoor.php`
-
-<img width="530" height="317" alt="image" src="https://github.com/user-attachments/assets/d121fe33-7926-46e1-ae48-61953859ac6b" />
-
-### PHP Web Server
-
 * via the webshell made before, execute some things to poke around in mysql
 
 `mysql -u root -p1Tookie -e "SHOW DATABASES"`
@@ -159,3 +136,18 @@ mysql -u root -p1Tookie --database=mysql -e "SHOW TABLES"
 
 <img width="497" height="34" alt="image" src="https://github.com/user-attachments/assets/92915330-73a8-47db-a589-df91a0c9aef1" />
 
+
+
+# Assignment 7.1 WebShells
+
+### Preparation
+
+* create a directory called webshells
+
+* copy /usr/share/webshells/php/simple-backdoor.php to the directory
+
+`/usr/share/webshells/php/simple-backdoor.php simple-backdoor.php`
+
+<img width="530" height="317" alt="image" src="https://github.com/user-attachments/assets/d121fe33-7926-46e1-ae48-61953859ac6b" />
+
+### PHP Web Server
