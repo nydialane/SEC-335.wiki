@@ -137,9 +137,21 @@ mysql -u root -p1Tookie --database=mysql -e "SHOW TABLES"
 
 <img width="1056" height="75" alt="image" src="https://github.com/user-attachments/assets/2b6a1151-0f05-4951-88ef-4e7e5acfadcf" />
 
+* this is a PBKDF2-HMAC-SHA512 hash type which requires 12100 hash-mode in hashcat
+
 * put Pippins hash into a file called hashPippin.txt but remove the following parts:
   * `:64:`
-  * :pbkdf2:
-* what should be left:
+  * `:pbkdf2:`
+
+* what should be left to put into hashcat:
 
 `sha512:30000:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg==`
+
+* furkan gave the hint that it started with a lowercase p so we can cut rockyou down to only those options
+
+`cat /home/champuser/rockyou.txt | grep -i "^p" > rockyouP.txt`
+
+* then use hashcat against it
+
+`hashcat -m 12100 hashPippin.txt -a 0 rockyouP.txt`
+
