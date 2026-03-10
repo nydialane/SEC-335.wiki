@@ -136,6 +136,9 @@ mysql -u root -p1Tookie --database=mysql -e "SHOW TABLES"
 
 <img width="497" height="34" alt="image" src="https://github.com/user-attachments/assets/92915330-73a8-47db-a589-df91a0c9aef1" />
 
+* all done!
+
+<img width="1094" height="28" alt="image" src="https://github.com/user-attachments/assets/f401fbce-a946-4877-9fd7-d1d5b99fc74c" />
 
 
 # Assignment 7.1 WebShells
