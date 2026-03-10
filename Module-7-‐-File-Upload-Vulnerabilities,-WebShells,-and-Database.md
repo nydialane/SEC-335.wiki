@@ -2,7 +2,7 @@
 
 ### Active Recon and Service Enumeration
 
- * open ports- services- version
+ * open ports, services, versions
 
 `nmap 10.0.5.25 -sV -Pn -p 1-65535 --open`
 
