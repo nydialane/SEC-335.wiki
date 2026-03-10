@@ -26,7 +26,7 @@
 
 <img width="384" height="180" alt="image" src="https://github.com/user-attachments/assets/fa5204ad-00ee-4514-a8d2-141d48dd9fdb" />
 
-## Remote Code Execution
+### Remote Code Execution
 
 * Upload a test file taking advantage of ftp's bad security config
 
@@ -67,7 +67,7 @@ put webshell.php /upload/nydia_webshell.php
 <img width="923" height="598" alt="image" src="https://github.com/user-attachments/assets/05cccdb9-d59c-475f-aef9-39efc9cb7ac4" />
 
 
-## Loot
+### Loot
 
 * by leveraging a permissions issue in a misconfigured service, we should be able to find sensitive data
 
@@ -85,7 +85,7 @@ put webshell.php /upload/nydia_webshell.php
 
 <img width="635" height="267" alt="image" src="https://github.com/user-attachments/assets/39f93e95-76d1-4535-b729-2395a958099d" />
 
-## Elevation
+### Elevation
 
 
 
