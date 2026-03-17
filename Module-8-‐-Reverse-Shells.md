@@ -77,3 +77,4 @@ weevely-fixed http://10.0.5.25/upload/nydia.php 1Tookie
 <img width="834" height="512" alt="image" src="https://github.com/user-attachments/assets/f5c7d5ad-3cdd-49d0-8c69-518418c68ae8" />
 
 
+# Class Activity 8.2 - Reverse Web Shells
