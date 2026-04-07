@@ -78,7 +78,13 @@ msfconsole
 
 <img width="633" height="283" alt="image" src="https://github.com/user-attachments/assets/f45c3091-b3a9-49cf-a231-af0e4a478a8d" />
 
-* Compile, give execute permissions and run
+
+***
+
+* get back into a bash session and get into galdalf account using previous password
+
+<img width="316" height="137" alt="image" src="https://github.com/user-attachments/assets/8f3c0179-699a-4635-8965-1f2d2b6eec88" />
+
 
 
 
