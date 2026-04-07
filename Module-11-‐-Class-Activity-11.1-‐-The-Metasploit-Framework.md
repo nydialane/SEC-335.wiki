@@ -66,6 +66,23 @@ msfconsole
 <img width="628" height="95" alt="image" src="https://github.com/user-attachments/assets/8916b03f-1918-46af-bd25-f336f4643881" />
 
 
+* search up exploits for the kernel 
+
+<img width="1113" height="318" alt="image" src="https://github.com/user-attachments/assets/9f78a674-1384-44a0-8c6f-ec1c59920fa9" />
+
+* in msfconsole session search the exploits - this would have helped us earlier if furkan didn't tell us which exploit to use
+
+<img width="626" height="187" alt="image" src="https://github.com/user-attachments/assets/53abec22-5f58-4636-94b6-f7c01696d1b4" />
+
+* go back to meterpreter - Sending to a temp directory because of having no privileges yet - Finding out file in target
+
+<img width="633" height="283" alt="image" src="https://github.com/user-attachments/assets/f45c3091-b3a9-49cf-a231-af0e4a478a8d" />
+
+* Compile, give execute permissions and run
+
+
+
+
 
 
 
